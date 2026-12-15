@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add("js")</script>
+<title>BROCODE – Men’s Barber Shop, launching soon</title>
+<meta name="description" content="BROCODE is a men’s barber shop launching soon. Haircuts, skin fades, beard trims and hot towel shaves. Pre-book your chair on WhatsApp.">
+<link rel="icon" href="images/logo.png">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="hd"><div class="wrap bar">
+  <a class="logo" href="#top"><img src="images/logo.png" alt="">BROCODE</a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#visit">Visit us</a><a class="btn" href="#book">PRE-BOOK</a></nav>
+</div></header>
+<div id="bg" aria-hidden="true"></div><div id="veil" aria-hidden="true"></div><div id="spot" aria-hidden="true"></div><canvas class="fx" id="gd" data-fx="dust" data-area="0,0,1,1" data-rate="5" aria-hidden="true" style="position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none"></canvas><div id="dim" aria-hidden="true"></div>
+
+<main id="top">
+<div class="hero">
+  <div class="beams" aria-hidden="true"><i style="left:6%;--r:5deg"></i><i style="left:37%;--r:-4deg;animation-delay:-3s,2.4s"></i><i style="left:67%;--r:6deg;animation-delay:-6s,2.4s"></i></div>
+  <div>
+    <div class="mark" id="mark" role="img" aria-label="BROCODE logo: scissors forming the letter B" data-ox="0.343" data-oy="0.565"><img class="mB" src="images/logo-b.png" alt=""><div class="sc"><img class="mS" src="images/logo-scissors.png" alt=""><img class="mL" src="images/logo-blade.png" alt="" style="transform-origin:33.0% 50.0%"></div></div>
+    <h1 aria-label="BROCODE"><span style="--i:0">B</span><span style="--i:1">R</span><span style="--i:2">O</span><span style="--i:3">C</span><span style="--i:4">O</span><span style="--i:5">D</span><span style="--i:6">E</span></h1>
+    <div class="soon"><i></i>LAUNCHING SOON</div>
+    <p>Men’s barber shop. Sharp cuts, clean fades and proper hot towel shaves. Opening soon.</p>
+    <div class="cta"><a class="btn" href="#book">PRE-BOOK A CHAIR</a></div>
+  </div>
+</div>
+
+<section id="services"><div class="wrap">
+  <h2 class="rv">Services and prices</h2>
+  <p class="sub rv">Every service starts with a quick chat about what you want.</p>
+  <div class="row"><div class="rv"><div class="ttl"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.12 8.12 12 12M20 4 8.12 15.88M14.8 14.8 20 20"/></svg></span><h3>Haircut</h3></div><p>Classic scissor or clipper cut, finished with a neat edge-up.</p><span class="price">₹99</span></div><div class="pic sv-l"><img src="images/cut.jpg" alt="Barber cutting a client’s hair with scissors" decoding="async"></div></div>
+  <div class="row l"><div class="rv"><div class="ttl"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="3" width="8" height="13" rx="2"/><path d="M9 16v4M11 16v4M13 16v4M15 16v4M12 7v3"/></svg></span><h3>Skin fade</h3></div><p>A smooth fade from skin up, with wash and styling.</p><span class="price">₹199</span></div><div class="pic sv-r"><img src="images/fade.jpg" alt="Close-up of a skin fade being finished with a trimmer" decoding="async"></div></div>
+  <div class="row"><div class="rv"><div class="ttl"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 13 11"/><path d="M13 11 20 4v5l-5 5z"/></svg></span><h3>Beard trim</h3></div><p>Shaped, lined up with a straight razor and finished with beard oil.</p><span class="price">₹100</span></div><div class="pic sv-l"><img src="images/beard.jpg" alt="Barber shaping a beard with a straight razor" decoding="async"></div></div>
+  <div class="row l"><div class="rv"><div class="ttl"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3c-1 2 1 3 0 5M12 3c-1 2 1 3 0 5M16 3c-1 2 1 3 0 5"/><rect x="4" y="11" width="16" height="9" rx="3"/></svg></span><h3>Hot towel shave</h3></div><p>Warm towel, rich lather and a close, comfortable razor shave.</p><span class="price">₹199</span></div><div class="pic sv-r open"><img src="images/shave.jpg" alt="Client relaxing with a hot towel before a shave" decoding="async"><canvas class="fx" data-fx="steam" data-area=".12,.5,.6,.72" data-rate="7" aria-hidden="true"></canvas></div></div>
+  <div class="row"><div class="rv"><div class="ttl"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="5" rx="1"/><path d="M6 12v5M9 12v5M12 12v5M15 12v5M18 12v5"/></svg></span><h3>Cut and beard combo</h3></div><p>Haircut and beard trim in one sitting. Our best value.</p><span class="price">₹159</span></div><div class="pic sv-l"><img src="images/shop.jpg" alt="Barber working on a client in the BROCODE shop" decoding="async"><canvas class="fx" data-fx="dust" data-area="0,.05,.8,.6" data-rate="9" aria-hidden="true"></canvas><span class="glow" style="left:9%;top:32%;--s:110px;--dl:0s"></span><span class="glow" style="left:64%;top:25%;--s:70px;--dl:1.2s"></span><span class="glow" style="left:44%;top:6%;--s:100px;--dl:2.1s"></span></div></div>
+  <p class="addon rv"><span class="ico sm"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></span>Add-on: head massage<b>₹150</b></p>
+</div></section>
+
+<section id="visit"><div class="wrap two">
+  <div class="fl">
+    <h2>Visit us</h2>
+    <p class="addr">BROCODE Men’s Barber Shop<br>R9JR+HFV Kattikkunnu, Uppathezhathu, Keralam</p>
+    <p class="soonnote">Launching soon. Planned opening hours below.</p>
+    <table class="hours" aria-label="Planned opening hours">
+      <tr><td>Monday to Friday</td><td>10:00 – 21:00</td></tr>
+      <tr><td>Saturday</td><td>09:00 – 22:00</td></tr>
+      <tr><td>Sunday</td><td>10:00 – 18:00</td></tr>
+    </table>
+    <a class="btn o" href="https://www.google.com/maps/search/?api=1&amp;query=R9JR%2BHFV%20Kattikkunnu%2C%20Uppathezhathu%2C%20Keralam" target="_blank" rel="noopener">OPEN IN GOOGLE MAPS</a>
+  </div>
+  <div class="pic fr"><img src="images/front.jpg" alt="BROCODE shop front at dusk with a barber pole by the door" decoding="async"><span class="glow" style="left:34%;top:62%;--s:120px;--dl:0s"></span><span class="glow" style="left:66%;top:62%;--s:110px;--dl:1.4s"></span><span class="glow" style="left:13%;top:48%;--s:60px;--dl:0.7s"></span></div>
+</div></section>
+
+<section id="book"><div class="wrap two">
+  <div class="pic fl sheen"><img src="images/tools.jpg" alt="Barber tools laid out on a wooden counter" decoding="async"></div>
+  <div class="fr">
+    <h2>Book a chair</h2>
+    <p class="sub" style="margin-bottom:28px">Pre-book your chair for our launch. Pick a service and time and we’ll confirm on WhatsApp.</p>
+    <form id="f">
+      <label>Your name<input id="nm" required autocomplete="name"></label>
+      <label>Service<select id="sv"><option>Haircut</option><option>Skin fade</option><option>Beard trim</option><option>Hot towel shave</option><option>Cut and beard combo</option><option>Head massage</option></select></label>
+      <label>Day and time<input id="dt" type="datetime-local" required></label>
+      <button class="btn" type="submit">SEND ON WHATSAPP</button>
+      <p class="fm" id="msg" role="status">This opens WhatsApp with your request filled in.</p>
+    </form>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><a class="logo" href="#top"><img src="images/logo.png" alt="">BROCODE</a><span>© BROCODE Men’s Barber Shop · Launching soon · Instagram @brocode.barbers</span></div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
